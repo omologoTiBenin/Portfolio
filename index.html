@@ -1,0 +1,720 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Portfolio professionnel de Vigo Ogoudeyi, annotateur de données spécialisé en annotation 2D, suivi vidéo et annotation 3D avec CVAT.">
+
+    <title>Vigo Ogoudeyi | Data Annotation Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Portrait professionnel */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-decoration {
+            flex: 0 0 320px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-photo {
+            width: 290px;
+            height: 350px;
+            object-fit: cover;
+            object-position: center 25%;
+            border-radius: 22px;
+            border: 4px solid rgba(255,255,255,0.15);
+            box-shadow: 0 15px 45px rgba(0,0,0,0.25);
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-decoration {
+                flex: auto;
+                margin-top: 25px;
+            }
+
+            .profile-photo {
+                width: 230px;
+                height: 280px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">VIGO<span>.</span></a>
+
+            <button type="button" class="menu-toggle" id="menu-toggle"
+                    aria-label="Ouvrir le menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" data-fr="Accueil" data-en="Home">Accueil</a></li>
+                <li><a href="#about" data-fr="À propos" data-en="About">À propos</a></li>
+                <li><a href="#skills" data-fr="Compétences" data-en="Skills">Compétences</a></li>
+                <li><a href="#projects" data-fr="Projets" data-en="Projects">Projets</a></li>
+                <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
+            </ul>
+
+            <button type="button" class="language-button" id="language-button"
+                    aria-label="Changer la langue">
+                EN
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ACCUEIL -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-label"
+                      data-fr="PORTFOLIO PROFESSIONNEL"
+                      data-en="PROFESSIONAL PORTFOLIO">
+                    PORTFOLIO PROFESSIONNEL
+                </span>
+
+                <h1>
+                    OGOUDEYI <span>Vigo Délé</span>
+                </h1>
+
+                <h2 data-fr="Annotateur de données | Data Annotation Specialist"
+                    data-en="Data Annotator | Data Annotation Specialist">
+                    Annotateur de données | Data Annotation Specialist
+                </h2>
+
+                <p data-fr="Spécialisé dans l'annotation d'images 2D, le suivi vidéo multi-objets et l'annotation de nuages de points 3D avec CVAT."
+                   data-en="Specialized in 2D image annotation, multi-object video tracking and 3D point cloud annotation using CVAT.">
+                    Spécialisé dans l'annotation d'images 2D, le suivi vidéo multi-objets et l'annotation de nuages de points 3D avec CVAT.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary"
+                       data-fr="Voir mes projets"
+                       data-en="View my projects">
+                        Voir mes projets
+                    </a>
+
+                    <a href="#contact" class="btn btn-secondary"
+                       data-fr="Me contacter"
+                       data-en="Contact me">
+                        Me contacter
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- PHOTO PROFESSIONNELLE -->
+            <div class="hero-decoration">
+                <img
+                    src="profile-professional.png"
+                    alt="Portrait professionnel de Vigo Ogoudeyi"
+                    class="profile-photo"
+                    loading="eager"
+                    decoding="async">
+            </div>
+
+        </section>
+
+
+        <!-- À PROPOS -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading">
+                <span class="section-tag"
+                      data-fr="MON PROFIL"
+                      data-en="MY PROFILE">
+                    MON PROFIL
+                </span>
+
+                <h2 data-fr="À propos de moi" data-en="About Me">
+                    À propos de moi
+                </h2>
+            </div>
+
+            <div class="about-content">
+
+                <div class="about-text">
+                    <h3 data-fr="Bonjour, je suis Vigo."
+                        data-en="Hello, I'm Vigo.">
+                        Bonjour, je suis Vigo.
+                    </h3>
+
+                    <p data-fr="Je suis un professionnel de l'annotation de données, intéressé par les technologies de vision par ordinateur et le développement de solutions liées à l'intelligence artificielle."
+                       data-en="I am a data annotation professional interested in computer vision technologies and the development of artificial intelligence solutions.">
+                        Je suis un professionnel de l'annotation de données, intéressé par les technologies de vision par ordinateur et le développement de solutions liées à l'intelligence artificielle.
+                    </p>
+
+                    <p data-fr="À travers mes projets pratiques, j'ai développé des compétences en annotation d'images, suivi d'objets dans des vidéos et annotation de nuages de points 3D à l'aide de CVAT."
+                       data-en="Through practical projects, I have developed skills in image annotation, object tracking in videos and 3D point cloud annotation using CVAT.">
+                        À travers mes projets pratiques, j'ai développé des compétences en annotation d'images, suivi d'objets dans des vidéos et annotation de nuages de points 3D à l'aide de CVAT.
+                    </p>
+
+                    <p data-fr="Mon objectif est de contribuer à la création de données de qualité destinées à l'entraînement et à l'amélioration des systèmes d'intelligence artificielle."
+                       data-en="My goal is to contribute to the creation of high-quality data for training and improving artificial intelligence systems.">
+                        Mon objectif est de contribuer à la création de données de qualité destinées à l'entraînement et à l'amélioration des systèmes d'intelligence artificielle.
+                    </p>
+                </div>
+
+                <div class="about-details">
+
+                    <div class="detail-item">
+                        <span data-fr="Localisation" data-en="Location">Localisation</span>
+                        <strong>Cotonou, Bénin</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span data-fr="Domaine" data-en="Field">Domaine</span>
+                        <strong>Data Annotation</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span data-fr="Outil principal" data-en="Main Tool">Outil principal</span>
+                        <strong>CVAT</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span data-fr="Disponibilité" data-en="Availability">Disponibilité</span>
+                        <strong data-fr="Temps partiel / Missions"
+                                data-en="Part-time / Projects">
+                            Temps partiel / Missions
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- COMPÉTENCES -->
+        <section class="section skills-section" id="skills">
+
+            <div class="section-heading">
+                <span class="section-tag"
+                      data-fr="SAVOIR-FAIRE"
+                      data-en="EXPERTISE">
+                    SAVOIR-FAIRE
+                </span>
+
+                <h2 data-fr="Mes compétences" data-en="My Skills">
+                    Mes compétences
+                </h2>
+
+                <p data-fr="Les principales techniques utilisées dans mes projets d'annotation."
+                   data-en="The main techniques used in my annotation projects.">
+                    Les principales techniques utilisées dans mes projets d'annotation.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <div class="skill-icon">▦</div>
+                    <h3 data-fr="Annotation 2D" data-en="2D Annotation">Annotation 2D</h3>
+                    <p data-fr="Bounding Boxes, Polygons, Polylines, Keypoints, Skeleton, Ellipses et segmentation par masques."
+                       data-en="Bounding boxes, polygons, polylines, keypoints, skeletons, ellipses and mask-based segmentation.">
+                        Bounding Boxes, Polygons, Polylines, Keypoints, Skeleton, Ellipses et segmentation par masques.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">◉</div>
+                    <h3 data-fr="Suivi vidéo" data-en="Video Tracking">Suivi vidéo</h3>
+                    <p data-fr="Track IDs, interpolation, Outside, gestion des identités et contrôle de cohérence."
+                       data-en="Track IDs, interpolation, Outside handling, identity management and consistency checks.">
+                        Track IDs, interpolation, Outside, gestion des identités et contrôle de cohérence.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">◇</div>
+                    <h3 data-fr="Annotation 3D" data-en="3D Annotation">Annotation 3D</h3>
+                    <p data-fr="Point Clouds, LiDAR, création et ajustement de cuboids 3D."
+                       data-en="Point clouds, LiDAR, creation and adjustment of 3D cuboids.">
+                        Point Clouds, LiDAR, création et ajustement de cuboids 3D.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">✓</div>
+                    <h3 data-fr="Contrôle qualité" data-en="Quality Control">Contrôle qualité</h3>
+                    <p data-fr="Vérification des annotations, cohérence des identifiants et contrôle des résultats."
+                       data-en="Annotation verification, ID consistency and result quality checks.">
+                        Vérification des annotations, cohérence des identifiants et contrôle des résultats.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- OUTILS -->
+        <section class="section tools-section">
+
+            <div class="section-heading">
+                <span class="section-tag"
+                      data-fr="ENVIRONNEMENT TECHNIQUE"
+                      data-en="TECHNICAL ENVIRONMENT">
+                    ENVIRONNEMENT TECHNIQUE
+                </span>
+
+                <h2 data-fr="Outils et technologies"
+                    data-en="Tools and Technologies">
+                    Outils et technologies
+                </h2>
+            </div>
+
+            <div class="tools-list">
+                <span>CVAT</span>
+                <span>OpenCV</span>
+                <span>Docker</span>
+                <span>Python</span>
+                <span>PHP</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+        </section>
+
+
+        <!-- PROJETS -->
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading">
+                <span class="section-tag"
+                      data-fr="MES RÉALISATIONS"
+                      data-en="MY WORK">
+                    MES RÉALISATIONS
+                </span>
+
+                <h2 data-fr="Projets réalisés" data-en="Featured Projects">
+                    Projets réalisés
+                </h2>
+
+                <p data-fr="Découvrez une sélection de mes projets pratiques réalisés avec CVAT."
+                   data-en="Explore a selection of my practical projects completed with CVAT.">
+                    Découvrez une sélection de mes projets pratiques réalisés avec CVAT.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- PROJET 2D -->
+                <article class="project-card">
+
+                    <div class="project-cover">
+                        <img src="images/IMAGE_ANNOTATION/Original_Images/image1.jpg"
+                             alt="Image originale du projet d'annotation 2D"
+                             loading="lazy" decoding="async">
+                        <span class="project-number">01</span>
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-category"
+                              data-fr="ANNOTATION 2D"
+                              data-en="2D ANNOTATION">
+                            ANNOTATION 2D
+                        </span>
+
+                        <h3 data-fr="Annotation d'images 2D"
+                            data-en="2D Image Annotation">
+                            Annotation d'images 2D
+                        </h3>
+
+                        <p data-fr="Annotation multi-images utilisant différentes techniques de détection, de segmentation et de repérage de points clés."
+                           data-en="Multi-image annotation using different object detection, segmentation and keypoint techniques.">
+                            Annotation multi-images utilisant différentes techniques de détection, de segmentation et de repérage de points clés.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Bounding Boxes</span>
+                            <span>Polygons</span>
+                            <span>Polylines</span>
+                            <span>Keypoints</span>
+                            <span>Skeleton</span>
+                            <span>Segmentation</span>
+                        </div>
+
+                        <button type="button" class="gallery-button"
+                                onclick="openGallery('gallery-2d')">
+                            <span data-fr="Explorer le projet"
+                                  data-en="Explore project">
+                                Explorer le projet
+                            </span>
+                            <span>↗</span>
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- PROJET VIDÉO -->
+                <article class="project-card">
+
+                    <div class="project-cover">
+                        <img src="images/VIDEO_TRACKING/Screenshots/vue.png"
+                             alt="Exemple de suivi vidéo"
+                             loading="lazy" decoding="async">
+                        <span class="project-number">02</span>
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-category"
+                              data-fr="SUIVI VIDÉO"
+                              data-en="VIDEO TRACKING">
+                            SUIVI VIDÉO
+                        </span>
+
+                        <h3 data-fr="Suivi multi-objets vidéo"
+                            data-en="Multi-Object Video Tracking">
+                            Suivi multi-objets vidéo
+                        </h3>
+
+                        <p data-fr="Suivi de 62 personnes dans une vidéo urbaine d'environ 30 secondes, avec maintien de l'identité des objets entre les images."
+                           data-en="Tracking 62 people in an urban video of approximately 30 seconds, while maintaining object identities across frames.">
+                            Suivi de 62 personnes dans une vidéo urbaine d'environ 30 secondes, avec maintien de l'identité des objets entre les images.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Track IDs</span>
+                            <span>Interpolation</span>
+                            <span>Outside</span>
+                            <span>Quality Control</span>
+                        </div>
+
+                        <button type="button" class="gallery-button"
+                                onclick="openGallery('gallery-video')">
+                            <span data-fr="Explorer le projet"
+                                  data-en="Explore project">
+                                Explorer le projet
+                            </span>
+                            <span>↗</span>
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- PROJET 3D -->
+                <article class="project-card">
+
+                    <div class="project-cover">
+                        <img src="images/3D_ANNOTATION/Screenshots/image1.png"
+                             alt="Exemple de nuage de points 3D"
+                             loading="lazy" decoding="async">
+                        <span class="project-number">03</span>
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-category"
+                              data-fr="ANNOTATION 3D"
+                              data-en="3D ANNOTATION">
+                            ANNOTATION 3D
+                        </span>
+
+                        <h3 data-fr="Annotation de nuage de points 3D"
+                            data-en="3D Point Cloud Annotation">
+                            Annotation de nuage de points 3D
+                        </h3>
+
+                        <p data-fr="Annotation d'un nuage de points représentant quatre véhicules, avec création et ajustement manuel de cuboids 3D."
+                           data-en="Annotation of a point cloud containing four vehicles, with manual creation and adjustment of 3D cuboids.">
+                            Annotation d'un nuage de points représentant quatre véhicules, avec création et ajustement manuel de cuboids 3D.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>LiDAR</span>
+                            <span>3D Cuboids</span>
+                            <span>Point Cloud</span>
+                        </div>
+
+                        <button type="button" class="gallery-button"
+                                onclick="openGallery('gallery-3d')">
+                            <span data-fr="Explorer le projet"
+                                  data-en="Explore project">
+                                Explorer le projet
+                            </span>
+                            <span>↗</span>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+
+            <div class="section-heading">
+                <span class="section-tag"
+                      data-fr="ÉCHANGEONS"
+                      data-en="LET'S CONNECT">
+                    ÉCHANGEONS
+                </span>
+
+                <h2 data-fr="Me contacter" data-en="Get in Touch">
+                    Me contacter
+                </h2>
+
+                <p data-fr="Vous avez un projet ou une opportunité de collaboration ? N'hésitez pas à me contacter."
+                   data-en="Have a project or collaboration opportunity? Feel free to get in touch.">
+                    Vous avez un projet ou une opportunité de collaboration ? N'hésitez pas à me contacter.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+
+                <!-- EMAIL -->
+                <a href="mailto:ogoudevi@gmail.com" class="contact-card">
+                    <span class="contact-icon">✉</span>
+                    <span>Email</span>
+                    <strong>ogoudevi@gmail.com</strong>
+                </a>
+
+                <!-- TELEPHONE -->
+                <a href="tel:+2290128626958" class="contact-card">
+                    <span class="contact-icon">☎</span>
+                    <span>Téléphone</span>
+                    <strong>+229 01 28 62 69 58</strong>
+                </a>
+
+                <a href="https://www.linkedin.com/in/vigo-ogoudeyi-138725347/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="contact-card">
+                    <span class="contact-icon">in</span>
+                    <span>LinkedIn</span>
+                    <strong data-fr="Voir mon profil"
+                            data-en="View my profile">
+                        Voir mon profil
+                    </strong>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">VIGO<span>.</span></a>
+
+        <p data-fr="© 2026 Vigo Ogoudeyi. Tous droits réservés."
+           data-en="© 2026 Vigo Ogoudeyi. All rights reserved.">
+            © 2026 Vigo Ogoudeyi. Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+    <!-- GALERIE 2D -->
+    <div class="gallery-modal" id="gallery-2d"
+         role="dialog" aria-modal="true"
+         aria-labelledby="gallery-2d-title" aria-hidden="true">
+
+        <div class="gallery-window">
+
+            <button type="button" class="gallery-close"
+                    onclick="closeGallery('gallery-2d')"
+                    aria-label="Fermer la galerie">×</button>
+
+            <h2 id="gallery-2d-title"
+                data-fr="Annotation d'images 2D"
+                data-en="2D Image Annotation">
+                Annotation d'images 2D
+            </h2>
+
+            <p data-fr="Présentation des images originales et des résultats annotés."
+               data-en="Presentation of original images and annotated results.">
+                Présentation des images originales et des résultats annotés.
+            </p>
+
+            <h3>Skeleton</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image1.jpg" alt="Image source du skeleton" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/skeleton.png" alt="Résultat du skeleton" loading="lazy">
+            </div>
+
+            <h3>Bounding Boxes</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image2.jpg" alt="Image source des bounding boxes" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/bounding-box.png" alt="Résultat des bounding boxes" loading="lazy">
+            </div>
+
+            <h3>Cuboids</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image3.jpg" alt="Image source des cuboids" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/cuboids.png" alt="Résultat des cuboids" loading="lazy">
+            </div>
+
+            <h3>Ellipse</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image4.jpg" alt="Image source de l'ellipse" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/ellipse2.png" alt="Résultat de l'ellipse" loading="lazy">
+            </div>
+
+            <h3>Ellipse</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image5.jpg" alt="Deuxième image source de l'ellipse" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/ellipse.png" alt="Deuxième résultat de l'ellipse" loading="lazy">
+            </div>
+
+            <h3>Keypoints</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image6.jpg" alt="Image source des keypoints" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/keypoints.png" alt="Résultat des keypoints" loading="lazy">
+            </div>
+
+            <h3>Polylines</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image6.jpg" alt="Image source des polylines" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/polyline.png" alt="Résultat des polylines" loading="lazy">
+            </div>
+
+            <h3 data-fr="Masque" data-en="Mask">Masque</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image7.jpg" alt="Image source du masque" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/mask.png" alt="Résultat du masque" loading="lazy">
+            </div>
+
+            <h3 data-fr="Polygone" data-en="Polygon">Polygone</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image8.jpg" alt="Image source du polygone" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/polygone.png" alt="Résultat du polygone" loading="lazy">
+            </div>
+
+            <h3>Prompting</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image9.jpg" alt="Image source du prompting" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/prompting.png" alt="Capture du prompting dans CVAT" loading="lazy">
+            </div>
+
+            <h3>Auto-Labeling</h3>
+            <div class="gallery-images">
+                <img src="images/IMAGE_ANNOTATION/Original_Images/image4.jpg" alt="Image source de l'auto-labeling" loading="lazy">
+                <img src="images/IMAGE_ANNOTATION/Screenshots/auto-labeling.png" alt="Capture de l'auto-labeling dans CVAT" loading="lazy">
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- GALERIE VIDÉO -->
+    <div class="gallery-modal" id="gallery-video"
+         role="dialog" aria-modal="true"
+         aria-labelledby="gallery-video-title" aria-hidden="true">
+
+        <div class="gallery-window">
+
+            <button type="button" class="gallery-close"
+                    onclick="closeGallery('gallery-video')"
+                    aria-label="Fermer la galerie">×</button>
+
+            <h2 id="gallery-video-title"
+                data-fr="Suivi multi-objets vidéo"
+                data-en="Multi-Object Video Tracking">
+                Suivi multi-objets vidéo
+            </h2>
+
+            <p data-fr="Captures du suivi des personnes, des identifiants et du contrôle qualité."
+               data-en="Screenshots of people tracking, object IDs and quality control.">
+                Captures du suivi des personnes, des identifiants et du contrôle qualité.
+            </p>
+
+            <div class="gallery-images">
+                <img src="images/VIDEO_TRACKING/Screenshots/vue.png" alt="Vue générale du suivi vidéo" loading="lazy">
+                <img src="images/VIDEO_TRACKING/Screenshots/interpolation.png" alt="Exemple d'interpolation" loading="lazy">
+                <img src="images/VIDEO_TRACKING/Screenshots/outside.png" alt="Gestion de la sortie du champ vidéo" loading="lazy">
+                <img src="images/VIDEO_TRACKING/Screenshots/tracking.png" alt="Capture du suivi multi-objets" loading="lazy">
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- GALERIE 3D -->
+    <div class="gallery-modal" id="gallery-3d"
+         role="dialog" aria-modal="true"
+         aria-labelledby="gallery-3d-title" aria-hidden="true">
+
+        <div class="gallery-window">
+
+            <button type="button" class="gallery-close"
+                    onclick="closeGallery('gallery-3d')"
+                    aria-label="Fermer la galerie">×</button>
+
+            <h2 id="gallery-3d-title"
+                data-fr="Annotation de nuage de points 3D"
+                data-en="3D Point Cloud Annotation">
+                Annotation de nuage de points 3D
+            </h2>
+
+            <p data-fr="Visualisation du nuage de points et des cuboids autour des véhicules."
+               data-en="Visualization of the point cloud and cuboids around the vehicles.">
+                Visualisation du nuage de points et des cuboids autour des véhicules.
+            </p>
+
+            <div class="gallery-images">
+                <img src="images/3D_ANNOTATION/Screenshots/image1.png" alt="Vue générale du nuage de points 3D" loading="lazy">
+                <img src="images/3D_ANNOTATION/Screenshots/image2.png" alt="Cuboids 3D annotant les véhicules" loading="lazy">
+                <img src="images/3D_ANNOTATION/Screenshots/image3.png" alt="Vue rapprochée des cuboids 3D" loading="lazy">
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- VISUALISATION INDIVIDUELLE D'UNE IMAGE -->
+    <div class="image-viewer" id="image-viewer">
+
+        <button type="button" class="viewer-close" id="viewer-close"
+                aria-label="Fermer">×</button>
+
+        <img id="viewer-image" src="" alt="Image agrandie">
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
